@@ -10,7 +10,7 @@ Cultura DevOps
 
 
 Novembro
-13/11
+20/11
 Criação de um Ambiente DevOps
 
 
