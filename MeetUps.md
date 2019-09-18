@@ -1,13 +1,9 @@
 # MeetUps
-Objetivo: Criar comunidade
-Quando: Quarta-feira depois do dia 15, das 19h às 21h
-Onde: Brooder?
+* Objetivo: Criar comunidade
+* Quando: Quarta-feira depois do dia 15, das 19h às 21h
+* Onde: Brooder?
 
 
-Mês
-Data
-Tema
-Palestrante
 Outubro
 16/10
 Cultura DevOps
