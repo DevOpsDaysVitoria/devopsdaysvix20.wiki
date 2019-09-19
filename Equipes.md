@@ -19,5 +19,5 @@ Giovani Balarini
 
 # Durante o Evento
 
-# Logistica (Credenciamento, organização do local, alimentação e palestrantes)
-# Técnica (Audio, som e internet)
+## Logistica (Credenciamento, organização do local, alimentação e palestrantes)
+## Técnica (Audio, som e internet)
