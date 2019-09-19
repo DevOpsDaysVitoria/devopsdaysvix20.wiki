@@ -1,19 +1,19 @@
 # Antes do Evento
 
-## Patrocinadores
+### Patrocinadores
 
 Michelle Ribeiro
 
-## Conteúdo (CfP, workshop, etc)
+### Conteúdo (CfP, workshop, etc)
 
 Gleydson Mazioli
 
 
-## Marketing (Design, brindes e redes sociais)
+### Marketing (Design, brindes e redes sociais)
 
 Rafaela Mazioli
 
-## GitHub e Website
+### GitHub e Website
 
 Giovani Balarini
 
