@@ -1,6 +1,6 @@
 # Antes do Evento
 
-### Apoiadores
+### Apoiadores e Ingressos
 
 Michelle Ribeiro
 
@@ -13,7 +13,7 @@ Gleydson Mazioli
 
 Rafaela Mazioli
 
-### GitHub e Website
+### DevOps (GitHub e Website)
 
 Giovani Balarini
 
