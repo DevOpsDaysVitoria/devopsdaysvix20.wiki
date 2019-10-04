@@ -13,11 +13,11 @@ Gleydson Mazioli
 
 Rafaela Mazioli
 
-### DevOps (GitHub e Website)
+### DevOps (GitHub, Website, Internet, Audio e Som)
 
 Giovani Balarini
+
 
 # Durante o Evento
 
 ### Logistica (Credenciamento, organização do local, alimentação e palestrantes)
-### Técnica (Audio, som e internet)
