@@ -1,6 +1,6 @@
 # Antes do Evento
 
-### Patrocinadores
+### Apoiadores
 
 Michelle Ribeiro
 
