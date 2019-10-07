@@ -7,4 +7,4 @@ Junte-se ao grupo do DevOpsDays Vitória no Telegram: https://t.me/joinchat/CfcD
 ### Lista de Tarefas Inicial
 
 Será convertida em issues: 
-[https://docs.google.com/spreadsheets/d/172pceyRiNglwzou1pv7vHA-6hCnfSq1jgefd7t_YQ68/edit#gid=1115838130](https://docs.google.com/spreadsheets/d/172pceyRiNglwzou1pv7vHA-6hCnfSq1jgefd7t_YQ68/edit#gid=1115838130)
+[https://drive.google.com/file/d/1tBHnXCRW1-ZMG0KtV18UGghFCWTqSJ__/view?usp=sharing](https://drive.google.com/file/d/1tBHnXCRW1-ZMG0KtV18UGghFCWTqSJ__/view?usp=sharing)
