@@ -1,36 +1,4 @@
 # MeetUps
 * Objetivo: Criar comunidade
-* Quando: Quarta-feira depois do dia 15, das 19h às 21h
-* Onde: Brooder?
-
-
-Outubro
-16/10
-Cultura DevOps
-
-
-Novembro
-20/11
-Criação de um Ambiente DevOps
-
-
-Dezembro
-11/12
-Infra Ágil
-
-
-Janeiro
-15/01
-DevSecOps
-
-
-Fevereiro
-08/02
-DevOpsDays Vix 
-
-
-Março
-11/03
-Cloud Híbrida
-
-
+* Onde: Brooder
+* Cronograma: Grupo no MeetUps: https://www.meetup.com/pt-BR/DevOps-Vix/
