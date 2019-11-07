@@ -16,7 +16,7 @@ Janeiro | DevSecOps |
 
 * Todos os MeetUps devem ser abertos e fechados por voluntários ativos do DevOps Vix, agradecendo a presença de todos, a abertura do local e os palestrantes;
 
-* Os meetups devem ser vendor-free. O palestrantes pode fazer a referência a ferramentas utilizadas, mas o MeetUp não deve ser transformado em uma plataforma de vendas;
+* Os meetups devem ser vendor-free. O palestrante pode fazer referências a ferramentas utilizadas, mas o MeetUp não deve ser transformado em uma plataforma de vendas;
 
 * A oferta de bebidas e comidas para os presentes é muito apreciada, mas devemos evitar a oferta apenas de cervejas. Outros grupos devem se sentir bem-vindos também!
 
