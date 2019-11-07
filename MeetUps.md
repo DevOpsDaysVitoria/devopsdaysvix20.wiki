@@ -20,4 +20,6 @@ Janeiro | DevSecOps |
 
 * A oferta de bebidas e comidas para os presentes é muito apreciada, mas devemos evitar a oferta apenas de cervejas. Outros grupos devem se sentir bem-vindos também!
 
+* O Código de Conduta do DevOpsDays também se aplica aqui: https://devopsdays.org/events/2020-vitoria/conduct
+
 (tem mais uma sugestão? Adicione ela aqui!)
