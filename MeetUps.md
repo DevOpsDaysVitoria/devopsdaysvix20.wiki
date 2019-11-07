@@ -12,7 +12,7 @@ Janeiro | DevSecOps |
 
 * A instituição e/ou palestrante convidados devem eleger um profissional que faça parte do seu quadro de funcionários ou deve ser a própria pessoa a apresentar. Terceiros não devem substituir a instituição/palestrante convidados;
 
-* As inscrições e devem ser feitas pela conta do Sympla do DevOps Vix. A administração da platforma Sympla e das redes sociais devem ser feitos por voluntários ativos do grupo DevOps Vix;
+* As inscrições devem ser feitas pela conta do Sympla do DevOps Vix. A administração da platforma Sympla e das redes sociais devem ser feitos por voluntários ativos do grupo DevOps Vix;
 
 * Todos os MeetUps devem ser abertos e fechados por voluntários ativos do DevOps Vix, agradecendo a presença de todos, a abertura do local e os palestrantes;
 
