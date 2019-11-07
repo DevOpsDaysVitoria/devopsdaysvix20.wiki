@@ -23,3 +23,7 @@ Janeiro | DevSecOps |
 * O Código de Conduta do DevOpsDays também se aplica aqui: https://devopsdays.org/events/2020-vitoria/conduct
 
 (tem mais uma sugestão? Adicione ela aqui!)
+
+# Proposta de Palestra
+
+Quer palestrar em um dos próximos MeetUps? [Envie sua proposta!](https://docs.google.com/forms/d/e/1FAIpQLSflCT5qVvnR9Jf1bIiAuwmcLVVKIpsUhrIxVPkoW7fBfA43XA/viewform)
