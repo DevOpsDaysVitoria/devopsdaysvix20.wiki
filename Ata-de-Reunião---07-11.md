@@ -51,3 +51,6 @@ As atividades foram lançadas como [issues](https://github.com/sprt-michelle/dev
    
 * Fazer apresentação do evento em PPT, como BH
 * Conversar com cada um dos participantes para estimular participação ou convidar a ser voluntário no dia do evento
+
+## 6) Próximos Passos
+* As atividades encontram-se disponíveis em [https://github.com/sprt-michelle/devopsdaysvix/projects/1](https://github.com/sprt-michelle/devopsdaysvix/projects/1)
