@@ -1,6 +1,14 @@
 Este documento contém a data contendo decisões discutidas nos encontros dos organizadores DevOpsDaysVix
 
 # Dia 07/11/2019 - 19:00 - 20:10
+Participantes:
+
+* Geovani Balarini
+* Gleydson Mazioli
+* Michelle Ribeiro
+* Rafaella Mazioli
+
+ 
 
 ## 1) Contatos realizados para patrocínio - Quem realizou, com qual empresa, e se teve retorno
    
