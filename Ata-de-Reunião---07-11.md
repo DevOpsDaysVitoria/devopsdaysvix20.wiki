@@ -1,7 +1,8 @@
-Este documento contém a data contendo decisões discutidas nos encontros dos organizadores DevOpsDaysVix
+Este documento contém um resumo das ações discutidas pelos organizadores do DevOpsDays Vix
 
 # Dia 07/11/2019 - 19:00 - 20:10
-Participantes:
+
+# Participantes:
 
 * Geovani Balarini
 * Gleydson Mazioli
