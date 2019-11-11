@@ -1,14 +1,17 @@
-Welcome to the devopsdaysvix wiki!
+# Welcome to the devopsdaysvix wiki!
+## [https://devopsdays.org/vitoria](https://devopsdays.org/vitoria)
 
-### Telegram
+Inscrições: https://www.sympla.com.br/devopsdays-vitoria-2020__672804
 
-Junte-se ao grupo do DevOpsDays Vitória no Telegram: https://t.me/joinchat/CfcDxlbPZkjOQTXIi5b6-g
+MeetUps: https://www.meetup.com/pt-BR/DevOps-Vix/
 
-### Links
-Grupo no MeetUps: https://www.meetup.com/pt-BR/DevOps-Vix/
+Facebook: https://www.facebook.com/events/1301974483304546/
 
-Grupo no Telegram: https://t.me/joinchat/CfcDxlbPZkjOQTXIi5b6-g
+Linkedin: https://www.linkedin.com/company/devopsdays-vitoria
 
-Evento no Facebook: https://www.facebook.com/events/1301974483304546/
+Telegram: https://t.me/joinchat/CfcDxlbPZkjOQTXIi5b6-g
 
-Evento no Sympla: https://organizador.sympla.com.br/event/preview/672804
+Telegram (apenas para Organizadores): https://t.me/joinchat/CfcDxlbPZkjOQTXIi5b6-g
+
+
+
