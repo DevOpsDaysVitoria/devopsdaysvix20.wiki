@@ -9,7 +9,7 @@ Facebook: https://www.facebook.com/events/1301974483304546/
 
 Linkedin: https://www.linkedin.com/company/devopsdays-vitoria
 
-Telegram: https://t.me/joinchat/CfcDxlbPZkjOQTXIi5b6-g
+Telegram: https://web.telegram.org/#/im?p=@devopsvix
 
 Telegram (apenas para Organizadores): https://t.me/joinchat/CfcDxlbPZkjOQTXIi5b6-g
 
