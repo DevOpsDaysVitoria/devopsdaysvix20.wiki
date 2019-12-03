@@ -5,11 +5,11 @@ Inscrições: https://www.sympla.com.br/devopsdays-vitoria-2020__672804
 
 MeetUps: https://www.meetup.com/pt-BR/DevOps-Vix/
 
-Facebook: https://www.facebook.com/events/1301974483304546/
+Facebook: https://www.facebook.com/DevOpsDaysVitoria/
 
 Linkedin: https://www.linkedin.com/company/devopsdays-vitoria
 
-Telegram: https://web.telegram.org/#/im?p=@devopsvix
+Telegram: https://t.me/devopsvix
 
 Telegram (apenas para Organizadores): https://t.me/joinchat/CfcDxlbPZkjOQTXIi5b6-g
 
