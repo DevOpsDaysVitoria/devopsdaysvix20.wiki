@@ -20,4 +20,5 @@ Giovani Balarini
 
 # Durante o Evento
 
-### Logistica (Credenciamento, organização do local, alimentação e palestrantes)
+### Voluntários
+Credenciamento, coffee-break e patrocinadores: https://docs.google.com/document/d/1nS7XuwaRE0TEX4yhNioLBn7P8OKwwZ0hXHQxVmXCQ-0/edit?folder=1kIYnT1aaBjPRq0Udf7WwZYct_fWMQGtE
