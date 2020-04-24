@@ -1,10 +1,8 @@
 # Agenda
-Mês | Tema | Local | Palestrante ou Institução
---- | ---- | ----- | -------------------------
-Outubro | Cultura DevOps | Brooder | Pag!
-Novembro | DevOps na Prática | UVV | Autoglass
-Dezembro | Infraestrutura Ágil | A Definir | SPIRIT
-Janeiro | DevSecOps | 
+Tema | Palestrante ou Institução
+---- | -------------------------
+Desenho de Infraestrutura como Código | João Maia
+Docker | Fred e Balarini
 
 # Código de Conduta
 
